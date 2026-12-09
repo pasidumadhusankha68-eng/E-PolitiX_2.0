@@ -34,11 +34,13 @@ function App() {
         <Route element={<StudentGuard />}>
           <Route path="/home" element={<Home />} />
           <Route path="/resources" element={<Resources />} />
-          <Route path="/gallery" element={<Gallery />} />
           <Route path="/progress" element={<Progress />} />
           <Route path="/classes" element={<Classes />} />
           <Route path="/profile" element={<Profile />} />
         </Route>
+
+        {/* gallery: accessible to everyone */}
+        <Route path="/gallery" element={<Gallery />} />
 
         {/* admin pages (students are redirected to /home) */}
         <Route

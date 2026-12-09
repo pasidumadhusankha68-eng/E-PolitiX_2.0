@@ -278,19 +278,22 @@ export default function Landing() {
     <div className="w-full relative min-h-screen cursor-default" style={{ background: gradientBg }}>
       {/* Snow: rendered once for the whole landing page */}
       <Snowfall
-        color="#ffffff"
+        color="#a5d8ff"
+        radius={[1, 2]}
+        speed={[0.5, 0.9]}
+        wind={[0.5, 1]}
         snowflakeCount={100}
-        opacity={[0.3, 0.7]}
         style={{
-        position: 'fixed',
-        top: 0,
-        left: 0,
-        width: '100vw',
-        height: '100vh',
-        zIndex: 50,
-        pointerEvents: 'none',
-  }}
-/>
+          position: 'fixed',
+          top: 0,
+          left: 0,
+          width: '100vw',
+          height: '100vh',
+          zIndex: 50,
+          pointerEvents: 'none',
+          opacity: 0.6,
+        }}
+      />
 
       <NavbarLanding />
 
