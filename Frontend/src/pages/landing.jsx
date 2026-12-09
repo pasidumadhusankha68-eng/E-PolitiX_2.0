@@ -21,6 +21,7 @@ import TypingText from '../components/TypingText'
 import GalleryMobile from '../components/GalleryMobile'
 import ReviewsMobile from '../components/ReviewsMobile'
 import Footer from '../components/Footer'
+import Snowfall from 'react-snowfall'
 
 
 import '@fontsource/bodoni-moda/700.css'
@@ -275,6 +276,22 @@ export default function Landing() {
 
   return (
     <div className="w-full relative min-h-screen cursor-default" style={{ background: gradientBg }}>
+      {/* Snow: rendered once for the whole landing page */}
+      <Snowfall
+        color="#ffffff"
+        snowflakeCount={100}
+        opacity={[0.3, 0.7]}
+        style={{
+        position: 'fixed',
+        top: 0,
+        left: 0,
+        width: '100vw',
+        height: '100vh',
+        zIndex: 50,
+        pointerEvents: 'none',
+  }}
+/>
+
       <NavbarLanding />
 
       {/* Hero Section - landing_page_bg.png */}

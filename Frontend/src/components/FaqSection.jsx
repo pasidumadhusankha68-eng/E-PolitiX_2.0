@@ -141,6 +141,16 @@ export default function FaqSection({ isVisible }) {
                 {youtubeIcon}
               </a>
             </div>
+            <div className="w-full aspect-video mt-10">
+              <iframe
+                className="w-full h-full rounded-xl"
+                src="https://www.youtube.com/embed/zmVufPGE6h0"
+                title="E-Politix video"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              ></iframe>
+            </div>
           </div>
 
           {/* RIGHT column - Accordion */}
